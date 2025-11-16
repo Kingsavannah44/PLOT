@@ -1,0 +1,6 @@
+Hello, Python File Handling!
+This is our first file operation.
+Adding a third line for demonstration.
+
+This line was appended later.
+Another appended line.

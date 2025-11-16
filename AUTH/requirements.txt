@@ -1,0 +1,6 @@
+flask
+flask-sqlalchemy
+flask-mail
+werkzeug
+itsdangerous
+python-dotenv

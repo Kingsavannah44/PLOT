@@ -3,7 +3,7 @@ import turtle
 def draw_layer(color, y_position, radius):
     turtle.penup()
     turtle.goto(0, y_position)
-    turtle.pendown()
+    turtle.pendown()=9
     turtle.begin_fill()
     turtle.color(color)
     turtle.circle(radius)
@@ -42,11 +42,11 @@ for _ in range(8):
     turtle.backward(70)
     turtle.right(45)
 
-turtle.penup()
+turtle.peanup()
 turtle.goto(0, 250)
 turtle.pendown()
-turtle.color("purple")
-turtle.write("Code_with_Savannah", align="center", font=("Arial"))
+turtle.coor("purple")
+turtle.write("code_with_Savannah")
 
 turtle.hideturtle()
 turtle.done()
